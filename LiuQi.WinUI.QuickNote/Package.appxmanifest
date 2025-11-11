@@ -9,7 +9,7 @@
 
   <Identity
     Name="fa5fb0f6-72f6-40ca-98ce-75b604b21012"
-    Publisher="CN=Liuqi-PC"
+    Publisher="CN=Liu Qi"
     Version="1.0.0.0" />
 
   <mp:PhoneIdentity PhoneProductId="fa5fb0f6-72f6-40ca-98ce-75b604b21012" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
