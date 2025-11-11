@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LiuQi.WinUI.QuickNote.Model/LiuQi.WinUI.QuickNote.Model.csproj" />
+  <Project Path="LiuQi.WinUI.QuickNote.View/LiuQi.WinUI.QuickNote.View.csproj" />
+  <Project Path="LiuQi.WinUI.QuickNote/LiuQi.WinUI.QuickNote.csproj">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+    <Deploy />
+  </Project>
+</Solution>

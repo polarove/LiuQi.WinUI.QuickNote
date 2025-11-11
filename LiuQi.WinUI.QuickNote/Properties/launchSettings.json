@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "LiuQi.WinUI.QuickNote (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "LiuQi.WinUI.QuickNote (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
